@@ -1,0 +1,32 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.env
+
+# 本地虚拟环境（pip install -r requirements.txt 生成），不进仓库
+.venv/
+.venv*/
+.python-version
+pyproject.toml
+uv.lock
+
+# —— 运行产物与凭证，一律不进仓库 ——
+# assets/ 下是每次爬取的 run 目录、浏览器 profile（含登录 cookie）、
+# llm_config.json（含 api_key）、showcv_profile（含个人简历）、preferences.json（个人求职偏好）
+assets/*
+!assets/.gitkeep
+# 只保留配置模板
+!assets/llm_config.example.json
+
+# 简历编辑器 profile 与导出数据
+chrome_user_data/
+post_data/
+showcv_profile/
+showcv_backups/
+showcv-resume.json
+showcv-resume.md
+
+# 本地个人笔记
+notes/
+*.local.md
