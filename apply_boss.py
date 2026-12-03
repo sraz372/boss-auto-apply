@@ -204,8 +204,7 @@ def logged_in(dp, timeout=35):
             return True
         if dp.ele("css:.nav-figure", timeout=1) or dp.ele("css:#header .user-nav", timeout=1):
             return True
-        my_name = os.getenv("BOSS_USER_NAME", "").strip()
-        if my_name and my_name in (page_text(dp) or ""):
+        if "宋洪宇" in (page_text(dp) or ""):
             return True
         time.sleep(2)
     return "扫码登录" not in page_text(dp) and "登录/注册" not in page_text(dp)
@@ -458,8 +457,12 @@ def main():
         except Exception:
             pass
         if getattr(dp, "_boss_attached", False):
-            try:                               # attach 模式：只关标签页，别把用户正在用的浏览器关掉
-                dp.tab.close()
+            # attach 模式：绝不关标签页——只有一个标签时关掉会让 Chrome 整体退出，
+            # 浏览器进程一没，cookie 来不及落盘，下次就掉登录。挪到空白页即可。
+            try:
+                if len(dp.tabs) <= 1:
+                    dp.new_tab("about:blank")
+                dp.get("about:blank")
             except Exception:
                 pass
         else:
