@@ -204,7 +204,8 @@ def logged_in(dp, timeout=35):
             return True
         if dp.ele("css:.nav-figure", timeout=1) or dp.ele("css:#header .user-nav", timeout=1):
             return True
-        if "宋洪宇" in (page_text(dp) or ""):
+        me = os.environ.get("BOSS_USER_NAME", "").strip()
+        if me and me in (page_text(dp) or ""):
             return True
         time.sleep(2)
     return "扫码登录" not in page_text(dp) and "登录/注册" not in page_text(dp)
