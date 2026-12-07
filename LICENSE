@@ -1,25 +1,20 @@
-MIT License
+版权所有（Proprietary License）
+Copyright (c) 2026 sraz372。保留所有权利。
 
-Copyright (c) 2025 boss-crawler-skill authors
-  upstream: https://github.com/zhansan379/boss-crawler-skill
+## 授权范围
 
-Copyright (c) 2026 sraz372
-  modifications: apply_boss.py, crawl batching, job gate, login-state handling
+购买者在获得本软件副本后，仅获得个人、非独占、不可转让的使用许可，仅限本人在求职场景中自用。
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+未经版权人书面许可，不得：
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. 转售、出租、出借、公开源码，或以任何形式二次分发本软件及其修改版本；
+2. 将本软件整体或模块拆分后用于其他商业产品或服务；
+3. 删除、篡改本文件中的版权声明。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+## 代码说明
+
+本仓库仅展示项目介绍与演示素材，不公开工具源码。运行所依赖的第三方库按其各自许可证使用，版权归原作者所有。
+
+## 免责声明
+
+本软件按“现状”提供，不保证投递结果、回复率，也不保证账号不受平台限制。使用者自行承担使用本工具产生的账号与合规风险。
